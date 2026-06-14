@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Khoj
+*.log
+khoj.log
+documents/
+*.db
+*.sqlite3
+
+# Secrets (DO NOT COMMIT)
+.env
+*.key
+*.pem
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Google Cloud SDK
+google-cloud-sdk/
+
+# Large files
+*.whl
+*.tar.gz
+*.zip
